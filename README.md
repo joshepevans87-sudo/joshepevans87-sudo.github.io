@@ -2,6 +2,8 @@
 
 I build practical AI workflows and websites for independent businesses in the Mississippi Delta.
 
+- [Development journal](DEVELOPMENT-JOURNAL.md) — dated, verified milestones across my active projects.
+
 - [Public portfolio](https://joshepevans87-sudo.github.io/) — projects, background, and collaboration.
 - [Promeo Storefront Studio](https://promeo-storefront-studio.joshep-evans87.chatgpt.site/) — veteran-owned web design for independent businesses, including mobile websites, online stores, customer inquiry funnels, SEO, Stripe integration, and custom AI workflows. Request a free preview before committing to a build.
 
