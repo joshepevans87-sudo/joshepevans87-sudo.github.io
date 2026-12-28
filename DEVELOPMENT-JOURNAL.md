@@ -10,4 +10,6 @@ This journal documents outcomes and product development; proprietary implementat
 - **LootHoller:** The private prototype remains in development; paid enrollment is not open.
 - **Portfolio:** Public milestones and private implementation evidence are maintained separately.
 
-Future entries will reflect completed and verified changes, not planned work or manufactured activity.
+Owner-led design sessions also refined the requirements and acceptance criteria for BIDRAID and Project H2. These are documented design advances, not claims of released features.
+
+Daily entries will reflect substantive work, including verified design decisions, research, implementation and testing. Work in progress is clearly labeled; no activity is manufactured.
